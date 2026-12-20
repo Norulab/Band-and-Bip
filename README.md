@@ -1,6 +1,6 @@
-# Atelier • Xiaomi Smart Band 10 and Amazfit Bip
+# Atelier • Xiaomi and Amazfit
 
-Five free watch faces by Norulab, in two independent native formats. Each displays 24-hour time, day and month. In order from left to right: **Quai 08**, **En marge**, **Magnétique**, **Banquise**, **Ligne de fuite**. These are static illustrations with live time and date fields. No animation.
+Five free watch faces by Norulab, in separate native formats. Each displays 24-hour time, day and month. In order from left to right: **Quai 08**, **En marge**, **Magnétique**, **Banquise**, **Ligne de fuite**. These are static illustrations with live time and date fields. No animation.
 
 The files are previews for manual installation. They have been checked in software. Bluetooth transfers, firmware acceptance and physical devices still need testing. These files are not official Xiaomi or Zepp store listings.
 
@@ -20,6 +20,14 @@ Only for the standard o66, 212 × 520 screen. Use an already connected Band 10 i
 
 Only for the original Bip and Bip Lite with 176 × 176 display. Do not use on Bip S, U or later models. With the watch already connected in Amazfish, choose Install File and select your .bin. Proceed only if it is identified as a **Watchface**. Alternatively use the Android Gadgetbridge installer with a paired watch.
 
+## Xiaomi Mi Smart Band 4
+
+[Download five Mi Band 4 BIN files](https://github.com/Norulab/Band-and-Bip/releases/tag/band4-v0.1.0) · [File checks](band4.json)
+
+![Five 120 by 240 clock faces for the Mi Smart Band 4](band4.png)
+
+These are for the Mi Smart Band 4 (120 × 240) only. With the band already connected in Gadgetbridge, open the matching **band4.bin** from your Android file manager and check the installer recognizes a watch face. You can also share the file with Notify for Mi Band. Some firmware versions may refuse custom faces. If installation is rejected, do not reset or unpair the band.
+
 ## Rebuild
 
 Use Python 3 and Pillow 12.3. The included DejaVu fonts have their [own license](licence-chiffres.txt). Source and original artwork are MIT licensed.
@@ -36,3 +44,11 @@ Run `python3 band10.py` to generate five Xiaomi project directories in band10/. 
 Run `python3 check_band.py` here after unpacking. The toolkit may warn about contrast against the black fallback colour. The actual faces use a full-screen image behind the digits. See the previews decoded from the finished binaries. The numeric identifiers are local project IDs, not store registrations.
 
 Each format is checked for 1,440 distinct minute displays and 366 calendar dates per design. Ambient mode on Band 10 uses the same outline numerals across the collection and shows time only.
+
+### Additional targets
+
+For Mi Band 4, compile the [independent Java reader](https://github.com/stirante/miband-watchface-parser/tree/31b7d04f4d832284bbc74fd13411e581f16b8b13) and run the Python builder with the resulting class directory:
+
+    src=/path/to/miband-watchface-parser/src/main/java/com/stirante/watchface/miband
+    javac -d classes "$src"/parser/*.java "$src"/utils/*.java RelireMiBand4.java
+    python3 band4.py classes
