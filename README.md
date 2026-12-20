@@ -1,3 +1,5 @@
+<a href="https://norulab.com/en/watch-faces/#atelier-15"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="56" height="56" alt="Norulab"></a>
+
 # Atelier • Xiaomi and Amazfit
 
 Five free watch faces by Norulab, in separate native formats. Each displays 24-hour time, day and month. In order from left to right: **Quai 08**, **En marge**, **Magnétique**, **Banquise**, **Ligne de fuite**. These are static illustrations with live time and date fields. No animation.
@@ -69,3 +71,7 @@ For GTR 3 Pro, use Zeus CLI 1.10.3 installed locally under node_modules.
     python3 gtr.py /path/to/node_modules
 
 The widget check covers both always-on constants, the time and date widgets, the three language mappings, separators and digit arrays. The builder checks the compiled Zepp package, all four model IDs and the NXP textures. The preview sheet uses decoded RGB565 assets, not an actual device capture.
+
+## More from Norulab
+
+[Explore the Atelier collection](https://norulab.com/en/watch-faces/#atelier-15) or [ask about a custom design for a Xiaomi or Amazfit display](https://norulab.com/en/watch-faces/#watch-face-licensing).
