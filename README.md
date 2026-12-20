@@ -75,3 +75,7 @@ The widget check covers both always-on constants, the time and date widgets, the
 ## More from Norulab
 
 [Explore the Atelier collection](https://norulab.com/en/watch-faces/#atelier-15) or [ask about a custom design for a Xiaomi or Amazfit display](https://norulab.com/en/watch-faces/#watch-face-licensing).
+
+**Free Garmin editions** · [Magnétique](https://norulab.com/garmin-watch-faces/magnetique/) · [Banquise](https://norulab.com/garmin-watch-faces/banquise/) · [Ligne de fuite](https://norulab.com/garmin-watch-faces/ligne-de-fuite/)
+
+**Wear OS 4+** · [Papier, a separate paid watch face](https://norulab.com/en/watch-faces/papier-wear-os/)
