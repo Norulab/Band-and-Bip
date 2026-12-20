@@ -8,7 +8,7 @@ The files are previews for manual installation. They have been checked in softwa
 
 ## Xiaomi Smart Band 10 standard
 
-[Download the five .face files](https://github.com/Norulab/Band-and-Bip/releases/tag/band10-v0.1.0) · [File checks](band10.json)
+[Choose a design at Norulab](https://norulab.com/en/watch-faces/#atelier-band10) · [Download the five .face files](https://github.com/Norulab/Band-and-Bip/releases/tag/band10-v0.1.0) · [File checks](band10.json)
 
 ![Active and ambient modes on the 212 × 520 display](band10.png)
 
@@ -16,7 +16,7 @@ Only for the standard o66, 212 × 520 screen. Use an already connected Band 10 i
 
 ## Amazfit Bip and Bip Lite
 
-[Download the five .bin files](https://github.com/Norulab/Band-and-Bip/releases/tag/bip-v0.1.0) · [File checks](bip.json)
+[Choose a design at Norulab](https://norulab.com/en/watch-faces/#atelier-bip) · [Download the five .bin files](https://github.com/Norulab/Band-and-Bip/releases/tag/bip-v0.1.0) · [File checks](bip.json)
 
 ![Reduced-colour designs for 176 × 176 reflective displays](bip.png)
 
@@ -24,7 +24,7 @@ Only for the original Bip and Bip Lite with 176 × 176 display. Do not use on Bi
 
 ## Xiaomi Mi Smart Band 4
 
-[Download five Mi Band 4 BIN files](https://github.com/Norulab/Band-and-Bip/releases/tag/band4-v0.1.0) · [File checks](band4.json)
+[Choose a design at Norulab](https://norulab.com/en/watch-faces/#atelier-band4) · [Download five Mi Band 4 BIN files](https://github.com/Norulab/Band-and-Bip/releases/tag/band4-v0.1.0) · [File checks](band4.json)
 
 ![Five 120 by 240 clock faces for the Mi Smart Band 4](band4.png)
 
@@ -32,7 +32,7 @@ These are for the Mi Smart Band 4 (120 × 240) only. With the band already conne
 
 ## Amazfit GTR 3 Pro
 
-[Download five GTR 3 Pro ZIP files](https://github.com/Norulab/Band-and-Bip/releases/tag/gtr3pro-v0.1.0) · [File checks](gtr.json)
+[Choose a design at Norulab](https://norulab.com/en/watch-faces/#atelier-gtr3pro) · [Download five GTR 3 Pro ZIP files](https://github.com/Norulab/Band-and-Bip/releases/tag/gtr3pro-v0.1.0) · [File checks](gtr.json)
 
 ![Five round GTR 3 Pro clocks in active and ambient modes](gtr.png)
 
