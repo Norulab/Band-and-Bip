@@ -1,0 +1,65 @@
+{
+  "configVersion": "v2",
+  "app": {
+    "appId": 0,
+    "appName": "Atelier",
+    "appType": "watchface",
+    "version": {
+      "code": 1,
+      "name": "0.1.0"
+    },
+    "vender": "Norulab",
+    "description": "A digital clock with a calendar and an ambient outline display.",
+    "icon": "images/preview.png"
+  },
+  "permissions": [],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "1.0.0",
+      "target": "1.0.1",
+      "minVersion": "1.0.0"
+    }
+  },
+  "targets": {
+    "gtr-3-pro": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "lockscreen": 1
+        }
+      },
+      "platforms": [
+        {
+          "name": "madrid",
+          "deviceSource": 229
+        },
+        {
+          "name": "madridw",
+          "deviceSource": 230
+        },
+        {
+          "name": "sofiaw",
+          "deviceSource": 242
+        },
+        {
+          "name": "madrid2",
+          "deviceSource": 6095106
+        }
+      ],
+      "designWidth": 480
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Atelier"
+    },
+    "fr-FR": {
+      "appName": "Atelier"
+    },
+    "es-ES": {
+      "appName": "Atelier"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

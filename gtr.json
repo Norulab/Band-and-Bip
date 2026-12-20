@@ -1,0 +1,42 @@
+{
+  "quai-08": {
+    "file": "norulab-quai-08-gtr3pro.zip",
+    "bytes": 104832,
+    "sha256": "89f6a69dd23d77afbfe85d58728903b574e5f8a19b6ec19c1ed778e0493e4364",
+    "localId": 9574901,
+    "assets": 35,
+    "peakLitPixels": 2652
+  },
+  "en-marge": {
+    "file": "norulab-en-marge-gtr3pro.zip",
+    "bytes": 100459,
+    "sha256": "e6749c21e17789d00a89e16aab4099fcd04158d94dd64f8b6ecef618a50dff88",
+    "localId": 9574902,
+    "assets": 35,
+    "peakLitPixels": 2652
+  },
+  "magnetique": {
+    "file": "norulab-magnetique-gtr3pro.zip",
+    "bytes": 192511,
+    "sha256": "46ddaf6b456597e99427fb45b1bc7c6c4644346d2e171d1e15a8d5d5b6a64a67",
+    "localId": 9574903,
+    "assets": 35,
+    "peakLitPixels": 2652
+  },
+  "banquise": {
+    "file": "norulab-banquise-gtr3pro.zip",
+    "bytes": 115370,
+    "sha256": "3207938d9c044c6ffa88153b78bc9854f90f76540732f06d5faca30e29b9d0a8",
+    "localId": 9574904,
+    "assets": 35,
+    "peakLitPixels": 2652
+  },
+  "ligne-de-fuite": {
+    "file": "norulab-ligne-de-fuite-gtr3pro.zip",
+    "bytes": 143882,
+    "sha256": "90a7fb96fe6a095f1b1e455162bc050cfd7257eab64465dd3497a376f4341c50",
+    "localId": 9574905,
+    "assets": 35,
+    "peakLitPixels": 2652
+  }
+}

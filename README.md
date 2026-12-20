@@ -28,6 +28,16 @@ Only for the original Bip and Bip Lite with 176 × 176 display. Do not use on Bi
 
 These are for the Mi Smart Band 4 (120 × 240) only. With the band already connected in Gadgetbridge, open the matching **band4.bin** from your Android file manager and check the installer recognizes a watch face. You can also share the file with Notify for Mi Band. Some firmware versions may refuse custom faces. If installation is rejected, do not reset or unpair the band.
 
+## Amazfit GTR 3 Pro
+
+[Download five GTR 3 Pro ZIP files](https://github.com/Norulab/Band-and-Bip/releases/tag/gtr3pro-v0.1.0) · [File checks](gtr.json)
+
+![Five round GTR 3 Pro clocks in active and ambient modes](gtr.png)
+
+For 480 × 480 GTR 3 Pro profiles 229, 230, 242 and 6095106 only. The calendar uses **MM-DD** here. Do not extract the ZIP. With the watch already connected in Gadgetbridge on Android, open the ZIP and check the design and author. Stop if your watch rejects the package or the installer does not identify a watch face.
+
+These are independent development builds, not store registrations. ZPM records production mode and an expiredTime value of 172800. Installation lifetime and device acceptance have not been established. Rebuild locally from source if needed.
+
 ## Rebuild
 
 Use Python 3 and Pillow 12.3. The included DejaVu fonts have their [own license](licence-chiffres.txt). Source and original artwork are MIT licensed.
@@ -52,3 +62,10 @@ For Mi Band 4, compile the [independent Java reader](https://github.com/stirante
     src=/path/to/miband-watchface-parser/src/main/java/com/stirante/watchface/miband
     javac -d classes "$src"/parser/*.java "$src"/utils/*.java RelireMiBand4.java
     python3 band4.py classes
+
+For GTR 3 Pro, use Zeus CLI 1.10.3 installed locally under node_modules.
+
+    node widgets.cjs
+    python3 gtr.py /path/to/node_modules
+
+The widget check covers both always-on constants, the time and date widgets, the three language mappings, separators and digit arrays. The builder checks the compiled Zepp package, all four model IDs and the NXP textures. The preview sheet uses decoded RGB565 assets, not an actual device capture.
