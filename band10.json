@@ -1,0 +1,32 @@
+{
+  "quai-08": {
+    "file": "norulab-quai-08-band10.face",
+    "bytes": 366296,
+    "sha256": "463573e32398227a83a699fd23c5d44c76a3245301073efe458640aa10ac5ce1",
+    "id": "842651731"
+  },
+  "en-marge": {
+    "file": "norulab-en-marge-band10.face",
+    "bytes": 420699,
+    "sha256": "2b8a81e1441ed65de69ce11fcd0fdad6113d745a236a3a7f7857d141ece8b2ba",
+    "id": "842651732"
+  },
+  "magnetique": {
+    "file": "norulab-magnetique-band10.face",
+    "bytes": 744964,
+    "sha256": "b9b6d3c374e12323bda39db291eafbf6078be7e0e798ce101eacbed2fd6843ac",
+    "id": "842651733"
+  },
+  "banquise": {
+    "file": "norulab-banquise-band10.face",
+    "bytes": 313888,
+    "sha256": "6939e484b2a7a82ab24e747c9b89a9ca257d0d3354779b22c22c66e6b47ba992",
+    "id": "842651734"
+  },
+  "ligne-de-fuite": {
+    "file": "norulab-ligne-de-fuite-band10.face",
+    "bytes": 367670,
+    "sha256": "f6de25f10c2986f10d705b7cf7fc472100bcdc286e2b76708dd17fc93e4a346e",
+    "id": "842651735"
+  }
+}
