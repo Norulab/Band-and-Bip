@@ -2,6 +2,8 @@
 
 # Atelier • Xiaomi and Amazfit
 
+[简体中文安装指南](README.zh-CN.md)
+
 Five free watch faces by Norulab, in separate native formats. Each displays 24-hour time, day and month. In order from left to right: **Quai 08**, **En marge**, **Magnétique**, **Banquise**, **Ligne de fuite**. These are static illustrations with live time and date fields. No animation.
 
 The files are previews for manual installation. They have been checked in software. Bluetooth transfers, firmware acceptance and physical devices still need testing. These files are not official Xiaomi or Zepp store listings.

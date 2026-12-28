@@ -1,0 +1,45 @@
+[English](README.md) · [Norulab](https://norulab.com/en/watch-faces/#atelier-15)
+
+# Atelier 小米手环与 Amazfit 表盘
+
+Norulab 设计的五款免费表盘。从左到右依次为 **Quai 08、En marge、Magnétique、Banquise、Ligne de fuite**。静态插画搭配实时更新的 24 小时制时间和日期。
+
+以下文件为手动安装的预览版，已通过软件检查。蓝牙传输、固件兼容性及实机显示仍待验证。请先核对设备型号，再下载对应文件。安装失败时请停止操作，保留原有配对。
+
+## 小米手环 10 标准版
+
+[选择表盘](https://norulab.com/en/watch-faces/#atelier-band10) · [下载五款 .face 文件](https://github.com/Norulab/Band-and-Bip/releases/tag/band10-v0.1.0) · [校验记录](band10.json)
+
+![小米手环 10 的五款表盘及常亮显示效果](band10.png)
+
+仅适用于标准版 o66，屏幕分辨率为 212 × 520。常亮模式只显示时间。请保留小米运动健康中的配对。在 Android 版 Notify for Xiaomi 中确认手环已连接，进入表盘页面，选择本地文件并打开对应的 .face 文件。传输期间保持手机靠近手环。如果提示重置或解除配对，请停止。可在手环上重新选择内置表盘。
+
+## 小米手环 4
+
+[选择表盘](https://norulab.com/en/watch-faces/#atelier-band4) · [下载五款 .bin 文件](https://github.com/Norulab/Band-and-Bip/releases/tag/band4-v0.1.0) · [校验记录](band4.json)
+
+![小米手环 4 的五款表盘](band4.png)
+
+仅适用于 120 × 240 的小米手环 4。确认手环已连接到 Gadgetbridge 后，在 Android 文件管理器中打开文件名以 `-band4.bin` 结尾的文件。安装器应将其识别为表盘。也可将文件分享至 Notify for Mi Band。部分固件可能拒绝自定义表盘。
+
+## Amazfit Bip 和 Bip Lite
+
+[选择表盘](https://norulab.com/en/watch-faces/#atelier-bip) · [下载五款 .bin 文件](https://github.com/Norulab/Band-and-Bip/releases/tag/bip-v0.1.0) · [校验记录](bip.json)
+
+![Amazfit Bip 和 Bip Lite 的五款表盘](bip.png)
+
+仅适用于 176 × 176 的初代 Bip 和 Bip Lite。请勿用于 Bip S、Bip U 或后续型号。确保手表已连接，在 Amazfish 中选择安装文件并打开对应的 .bin。仅在文件被识别为表盘（Watchface）时继续。也可以使用 Android 版 Gadgetbridge 的安装器。
+
+## Amazfit GTR 3 Pro
+
+[选择表盘](https://norulab.com/en/watch-faces/#atelier-gtr3pro) · [下载五款 ZIP 文件](https://github.com/Norulab/Band-and-Bip/releases/tag/gtr3pro-v0.1.0) · [校验记录](gtr.json)
+
+![GTR 3 Pro 的五款表盘及常亮显示效果](gtr.png)
+
+仅适用于 480 × 480 的 GTR 3 Pro，设备配置编号为 229、230、242 或 6095106。日期格式为月-日。请勿解压 ZIP。确认手表已连接到 Android 版 Gadgetbridge 后，打开 ZIP 并核对表盘及作者。若安装器未识别为表盘或手表拒绝安装，请停止操作。
+
+这些独立开发版本的 ZPM 文件记录了生产模式及 `expiredTime` 值 172800。实际有效期及设备兼容性仍待确认。
+
+## 更多作品
+
+[查看 Atelier 系列](https://norulab.com/en/watch-faces/#atelier-15) · [联系 Norulab 定制表盘](https://norulab.com/en/watch-faces/#watch-face-licensing) · [构建说明及许可（英文）](README.md#rebuild)
