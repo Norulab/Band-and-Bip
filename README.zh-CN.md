@@ -14,6 +14,8 @@ Norulab 设计的五款免费表盘。从左到右依次为 **Quai 08、En marge
 
 仅适用于标准版 o66，屏幕分辨率为 212 × 520。常亮模式只显示时间。根据 [Notify 兼容性说明](https://mibandnotify.com/xiaomi-mi-band/)，小米手环 10 要求卸载官方应用。在 Android 版 Notify for Xiaomi 中确认手环已连接，进入表盘页面，选择本地文件并打开对应的 .face 文件。传输期间保持手机靠近手环。如果提示重置或解除配对，请停止。可在手环上重新选择内置表盘。
 
+**OpenMemeBand 安卓版（测试阶段）。** 连接标准版小米手环 10 后，下载上方五个 FACE 文件中的一个。打开 Band → Faces & apps → Install face from file，选择下载的文件。OpenMemeBand 已识别全部五个文件，屏幕尺寸均为 212 × 520。Norulab 尚未在实机上测试传输。
+
 ## 小米手环 4
 
 [选择表盘](https://norulab.com/en/watch-faces/#atelier-band4) · [下载五款 .bin 文件](https://github.com/Norulab/Band-and-Bip/releases/tag/band4-v0.1.0) · [校验记录](band4.json)
