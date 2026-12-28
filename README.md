@@ -14,7 +14,7 @@ The files are previews for manual installation. They have been checked in softwa
 
 ![Active and ambient modes on the 212 × 520 display](band10.png)
 
-Only for the standard o66, 212 × 520 screen. Use an already connected Band 10 in Notify for Xiaomi on Android. Keep your existing Mi Fitness pairing. In Watch faces, choose a local file and select the .face matching the design. Keep the phone nearby during the transfer. If prompted to reset or unpair, stop. A built-in watch face can be selected again from the band.
+Only for the standard o66, 212 × 520 screen. Use an already connected Band 10 in Notify for Xiaomi on Android. The [Notify compatibility table](https://mibandnotify.com/xiaomi-mi-band/) lists removal of the official app as a requirement for Band 10. In Watch faces, choose a local file and select the .face matching the design. Keep the phone nearby during the transfer. If prompted to reset or unpair, stop. A built-in watch face can be selected again from the band.
 
 ## Amazfit Bip and Bip Lite
 
