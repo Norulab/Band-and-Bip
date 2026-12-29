@@ -22,6 +22,12 @@ Prefer a photo background? Use [Crique Azur in Mi Fitness](https://norulab.com/e
 
 **Smart Band 11** · [日本語で読む Mi Fitness の設定ガイド](https://github.com/Norulab/.github/blob/main/profile/smart-band-11.ja.md) · [Photo background for Smart Band 11](https://norulab.com/en/watch-faces/crique-azur/#mi-band-11). Use the PNG with Mi Fitness for this model.
 
+## Amazfit Active 2 Square
+
+[Download Crique Azur (390 × 450 PNG)](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) · [Amazfit instructions](https://support.amazfit.com/us/amazfit_active_2%28square%29/docs/O8WGddIj8oyuznxEyQVcFxjsngb)
+
+Save the PNG to your phone. With the watch connected, open **Zepp → Device → Amazfit Active 2 (Square) → Watch Faces → Photo Watch Faces**. Choose a style, select Crique Azur from your album and check the crop before syncing. The PNG supplies the background only. Physical testing is pending.
+
 ## Amazfit Bip 6
 
 [Download Crique Azur (390 × 450 PNG)](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) · [Amazfit instructions](https://in.amazfit.com/pages/faq/how-do-i-add-a-customized-photo-watch-face-to-my-amazfit-bip-6)
