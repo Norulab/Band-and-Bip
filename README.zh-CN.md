@@ -65,6 +65,9 @@ Norulab 设计的五款免费表盘。从左到右依次为 **Quai 08、En marge
 - **设备 → Amazfit Cheetah 2 Ultra → 表盘商店 → 自定义背景** · [PNG 480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) · [说明书](https://support.amazfit.com/en/amazfit_cheetah_2_ultra/files/user-manual%28NFC%29.pdf.pdf#page=5)
 - **我的 → 我的设备 → Amazfit GTR 4 Limited Edition → 表盘 → 自定义背景** · [PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · [说明书](https://support.amazfit.com/it/amazfit_gtr_4_limited_edition/files/user-manual.pdf.pdf#page=4)
 - **我的 → Amazfit GTR 3 Pro Limited Edition → 表盘 → 自定义背景** · [PNG 480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) · [说明书](https://support.amazfit.com/it/amazfit_gtr_3_pro_limited_edition/files/user-manual.pdf.pdf#page=4)
+- **设备 → Amazfit Active 2 (Round) → 表盘 → 自定义背景** · [PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · [说明书](https://support.amazfit.com/en/amazfit_active_2%28round%29/files/user-manual%28NFC%29.pdf.pdf#page=4)
+- **设备 → Amazfit Active 2 (Square) → 表盘 → 照片表盘** · [PNG 390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) · [说明书](https://support.amazfit.com/it/amazfit_active_2%28square%29/files/user-manual%28NFC%29.pdf.pdf#page=4)
+- **我的 → Amazfit Cheetah (Square) → 表盘 → 自定义背景** · [PNG 390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) · [说明书](https://support.amazfit.com/en/amazfit_cheetah%28square%29/files/user-manual.pdf.pdf#page=5)
 
 ## Amazfit GTR 3 Pro
 
