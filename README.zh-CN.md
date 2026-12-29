@@ -69,6 +69,8 @@ Norulab 设计的五款免费表盘。从左到右依次为 **Quai 08、En marge
 - **设备 → Amazfit Active 2 (Square) → 表盘 → 照片表盘** · [PNG 390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) · [说明书](https://support.amazfit.com/it/amazfit_active_2%28square%29/files/user-manual%28NFC%29.pdf.pdf#page=4)
 - **我的 → Amazfit Cheetah (Square) → 表盘 → 自定义背景** · [PNG 390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) · [说明书](https://support.amazfit.com/en/amazfit_cheetah%28square%29/files/user-manual.pdf.pdf#page=5)
 
+**裁剪前请确认具体版本。** Bip 5 Core（8782089）与 Unity 均为 320 × 380，但目前只有 Unity 的说明书明确列出了照片菜单。Zeus 中 GTR 4 New（9437441）为 480 × 480，普通 GTR 4 为 466 × 466。GTS 4 mini new（9502977）为 390 × 450，原版为 336 × 384。请先确认能否选择照片。仅凭 A2040 或 A2035 无法区分版本。 [Zepp](https://github.com/orgs/zepp-health/discussions/646)
+
 ## Amazfit GTR 3 Pro
 
 [选择表盘](https://norulab.com/en/watch-faces/#atelier-gtr3pro) · [下载五款 ZIP 文件](https://github.com/Norulab/Band-and-Bip/releases/tag/gtr3pro-v0.1.0) · [校验记录](gtr.json)
