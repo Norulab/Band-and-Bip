@@ -18,6 +18,8 @@ Only for the standard o66, 212 × 520 screen. Use an already connected Band 10 i
 
 **OpenMemeBand on Android (alpha).** With the standard Smart Band 10 connected, download one of the five FACE files above. Open Band → Faces & apps → Install face from file and select the file. The OpenMemeBand parser recognised all five at 212 × 520. Norulab has yet to test transfer on a physical band.
 
+Prefer a photo background? Use [Crique Azur in Mi Fitness](https://norulab.com/en/watch-faces/crique-azur/#mi-fitness). This 212 × 520 PNG is a separate option for the standard Smart Band 10. Follow the Mi Fitness guide on a band already paired with that app.
+
 ## Amazfit Bip and Bip Lite
 
 [Choose a design at Norulab](https://norulab.com/en/watch-faces/#atelier-bip) · [Download the five .bin files](https://github.com/Norulab/Band-and-Bip/releases/tag/bip-v0.1.0) · [File checks](bip.json)
