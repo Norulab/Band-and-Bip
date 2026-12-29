@@ -18,6 +18,16 @@ Norulab 设计的五款免费表盘。从左到右依次为 **Quai 08、En marge
 
 如果使用小米运动健康（Mi Fitness），可参考[小米手环 10 标准版的照片背景指南](https://norulab.com/en/watch-faces/crique-azur/#mi-fitness)，下载 212 × 520 的 Crique Azur PNG 图片。此方法与安装表盘文件不同。
 
+## 小米手环 11 和 11 NFC · 照片背景
+
+[下载 Crique Azur 图片（PNG，212 × 520）](https://norulab.com/assets/portfolio/rivage-crique-azur-212x520.png) · [Norulab 使用指南](https://norulab.com/en/watch-faces/crique-azur/#mi-band-11)
+
+先把图片保存到手机相册。在小米运动健康（Mi Fitness）中打开“设备”，进入表盘管理，依次选择“全部”和“自定义”，下载喜欢的表盘样式。在详情页点“编辑”，选择“添加照片”，从相册选取图片。调整裁剪范围后保存，检查时间是否清晰，再点“应用”并等待同步完成。
+
+这张图片用作背景，时间和日期由所选表盘样式显示。Norulab 尚未在实机上测试同步。菜单名称可能随应用版本变化。
+
+小米官方说明：[小米手环 11](https://www.mi.com/global/support/faq/details/KA-731992/) · [小米手环 11 NFC](https://www.mi.com/global/support/faq/details/KA-731995/)
+
 ## 小米手环 4
 
 [选择表盘](https://norulab.com/en/watch-faces/#atelier-band4) · [下载五款 .bin 文件](https://github.com/Norulab/Band-and-Bip/releases/tag/band4-v0.1.0) · [校验记录](band4.json)
