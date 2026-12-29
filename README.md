@@ -20,6 +20,8 @@ Only for the standard o66, 212 × 520 screen. Use an already connected Band 10 i
 
 Prefer a photo background? Use [Crique Azur in Mi Fitness](https://norulab.com/en/watch-faces/crique-azur/#mi-fitness). This 212 × 520 PNG is a separate option for the standard Smart Band 10. Follow the Mi Fitness guide on a band already paired with that app.
 
+**Smart Band 11** · [日本語で読む Mi Fitness の設定ガイド](https://github.com/Norulab/.github/blob/main/profile/smart-band-11.ja.md) · [Photo background for Smart Band 11](https://norulab.com/en/watch-faces/crique-azur/#mi-band-11). Use the PNG with Mi Fitness for this model.
+
 ## Amazfit Bip and Bip Lite
 
 [Choose a design at Norulab](https://norulab.com/en/watch-faces/#atelier-bip) · [Download the five .bin files](https://github.com/Norulab/Band-and-Bip/releases/tag/bip-v0.1.0) · [File checks](bip.json)
