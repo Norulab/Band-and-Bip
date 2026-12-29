@@ -46,6 +46,8 @@ For 480 × 480 GTR 3 Pro profiles 229, 230, 242 and 6095106 only. The calendar u
 
 These are independent development builds, not store registrations. ZPM records production mode and an expiredTime value of 172800. Installation lifetime and device acceptance have not been established. Rebuild locally from source if needed.
 
+For a personal photo on the GTR 3 Pro, follow the [Zepp photo guide](https://norulab.com/en/watch-faces/crique-azur/#zepp). This option uses a picture from your phone rather than a development ZIP.
+
 ## Rebuild
 
 Use Python 3 and Pillow 12.3. The included DejaVu fonts have their [own license](licence-chiffres.txt). Source and original artwork are MIT licensed.
