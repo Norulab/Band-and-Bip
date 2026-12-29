@@ -59,6 +59,9 @@ Save the PNG to your phone and keep the watch connected. In Zepp, choose a style
 - **Devices → Amazfit Cheetah 2 Ultra → Watch Face Store → Custom background** · [PNG 480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) · [Manual](https://support.amazfit.com/en/amazfit_cheetah_2_ultra/files/user-manual%28NFC%29.pdf.pdf#page=5)
 - **Profile → My devices → Amazfit GTR 4 Limited Edition → Watch Faces → Custom Background** · [PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · [Manual](https://support.amazfit.com/it/amazfit_gtr_4_limited_edition/files/user-manual.pdf.pdf#page=4)
 - **Profile → Amazfit GTR 3 Pro Limited Edition → Watch Faces → Custom background** · [PNG 480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) · [Manual](https://support.amazfit.com/it/amazfit_gtr_3_pro_limited_edition/files/user-manual.pdf.pdf#page=4)
+- **Device → Amazfit Active 2 (Round) → Watch Faces → Customize Background** · [PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · [Manual](https://support.amazfit.com/en/amazfit_active_2%28round%29/files/user-manual%28NFC%29.pdf.pdf#page=4)
+- **Device → Amazfit Active 2 (Square) → Watch Faces → Photo Watch Faces** · [PNG 390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) · [Manual](https://support.amazfit.com/it/amazfit_active_2%28square%29/files/user-manual%28NFC%29.pdf.pdf#page=4)
+- **Profile → Amazfit Cheetah (Square) → Watch Faces → Custom Background** · [PNG 390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) · [Manual](https://support.amazfit.com/en/amazfit_cheetah%28square%29/files/user-manual.pdf.pdf#page=5)
 
 ## Amazfit GTR 3 Pro
 
