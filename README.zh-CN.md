@@ -36,6 +36,12 @@ Norulab 设计的五款免费表盘。从左到右依次为 **Quai 08、En marge
 
 仅适用于 120 × 240 的小米手环 4。确认手环已连接到 Gadgetbridge 后，在 Android 文件管理器中打开文件名以 `-band4.bin` 结尾的文件。安装器应将其识别为表盘。也可将文件分享至 Notify for Mi Band。部分固件可能拒绝自定义表盘。
 
+## Amazfit Bip 6
+
+[下载 Crique Azur 背景图（390 × 450 PNG）](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) · [Amazfit 官方说明](https://in.amazfit.com/pages/faq/how-do-i-add-a-customized-photo-watch-face-to-my-amazfit-bip-6)
+
+将图片保存到手机相册。在 Zepp 中打开「设备 → Amazfit Bip 6 → 表盘 → 自定义背景」，选择样式，从相册中选取图片并同步到手表。图片仅用作背景，时间由 Zepp 显示。尚待实机测试。
+
 ## Amazfit Bip 和 Bip Lite
 
 [选择表盘](https://norulab.com/en/watch-faces/#atelier-bip) · [下载五款 .bin 文件](https://github.com/Norulab/Band-and-Bip/releases/tag/bip-v0.1.0) · [校验记录](bip.json)
