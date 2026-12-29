@@ -56,6 +56,16 @@ Norulab 设计的五款免费表盘。从左到右依次为 **Quai 08、En marge
 
 仅适用于 176 × 176 的初代 Bip 和 Bip Lite。请勿用于 Bip S、Bip U 或后续型号。确保手表已连接，在 Amazfish 中选择安装文件并打开对应的 .bin。仅在文件被识别为表盘（Watchface）时继续。也可以使用 Android 版 Gadgetbridge 的安装器。
 
+## Amazfit 照片表盘 · Crique Azur
+
+先将图片保存到手机相册，保持手表与手机连接。在 Zepp 中选择对应款式，导入图片，确认时间位置后同步。以下为厂商说明中的操作路径，尚未在实机上测试。
+
+- **我的 → Amazfit Band 7 → 表盘 → 自定义表盘** · [PNG 194 × 368](https://norulab.com/assets/portfolio/rivage-crique-azur-194x368.png) · [说明书](https://support.amazfit.com/en/amazfit_band_7/files/user-manual.pdf.pdf#page=3)
+- **设备 → Amazfit T-Rex Dual Solar → 表盘 → 照片表盘** · [PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · [说明书](https://support.amazfit.com/en/amazfit_t-rex_dual_solar/files/user-manual.pdf.pdf#page=6)
+- **设备 → Amazfit Cheetah 2 Ultra → 表盘商店 → 自定义背景** · [PNG 480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) · [说明书](https://support.amazfit.com/en/amazfit_cheetah_2_ultra/files/user-manual%28NFC%29.pdf.pdf#page=5)
+- **我的 → 我的设备 → Amazfit GTR 4 Limited Edition → 表盘 → 自定义背景** · [PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · [说明书](https://support.amazfit.com/it/amazfit_gtr_4_limited_edition/files/user-manual.pdf.pdf#page=4)
+- **我的 → Amazfit GTR 3 Pro Limited Edition → 表盘 → 自定义背景** · [PNG 480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) · [说明书](https://support.amazfit.com/it/amazfit_gtr_3_pro_limited_edition/files/user-manual.pdf.pdf#page=4)
+
 ## Amazfit GTR 3 Pro
 
 [选择表盘](https://norulab.com/en/watch-faces/#atelier-gtr3pro) · [下载五款 ZIP 文件](https://github.com/Norulab/Band-and-Bip/releases/tag/gtr3pro-v0.1.0) · [校验记录](gtr.json)
