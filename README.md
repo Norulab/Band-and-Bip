@@ -8,6 +8,8 @@ Five free watch faces by Norulab, in separate native formats. Each displays 24-h
 
 The files are previews for manual installation. They have been checked in software. Bluetooth transfers, firmware acceptance and physical devices still need testing. These files are not official Xiaomi or Zepp store listings.
 
+For a coastal design, see [Rivage · Crique Azur](https://github.com/Norulab/astrobox-resource-979878760101) for the standard Smart Band 10. Its [separate release](https://github.com/Norulab/astrobox-resource-979878760101/releases/tag/v1.0.1) includes FACE and BIN files.
+
 ## Xiaomi Smart Band 10 standard
 
 [Choose a design at Norulab](https://norulab.com/en/watch-faces/#atelier-band10) · [Download the five .face files](https://github.com/Norulab/Band-and-Bip/releases/tag/band10-v0.1.0) · [File checks](band10.json)
