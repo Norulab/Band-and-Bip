@@ -63,6 +63,8 @@ Save the PNG to your phone and keep the watch connected. In Zepp, choose a style
 - **Device → Amazfit Active 2 (Square) → Watch Faces → Photo Watch Faces** · [PNG 390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) · [Manual](https://support.amazfit.com/it/amazfit_active_2%28square%29/files/user-manual%28NFC%29.pdf.pdf#page=4)
 - **Profile → Amazfit Cheetah (Square) → Watch Faces → Custom Background** · [PNG 390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) · [Manual](https://support.amazfit.com/en/amazfit_cheetah%28square%29/files/user-manual.pdf.pdf#page=5)
 
+**Check the variant before cropping.** Bip 5 Core (8782089) and Unity share 320 × 380, but the photo menu is documented for Unity only. GTR 4 New (9437441) uses 480 × 480 in Zeus, compared with 466 × 466 for GTR 4. GTS 4 mini new (9502977) uses 390 × 450, compared with 336 × 384 for the original. Check for a photo picker before using these dimensions. The A2040 and A2035 model numbers alone do not identify the variant. [Zepp](https://github.com/orgs/zepp-health/discussions/646)
+
 ## Amazfit GTR 3 Pro
 
 [Choose a design at Norulab](https://norulab.com/en/watch-faces/#atelier-gtr3pro) · [Download five GTR 3 Pro ZIP files](https://github.com/Norulab/Band-and-Bip/releases/tag/gtr3pro-v0.1.0) · [File checks](gtr.json)
