@@ -50,6 +50,16 @@ Only for the original Bip and Bip Lite with 176 × 176 display. Do not use on Bi
 
 These are for the Mi Smart Band 4 (120 × 240) only. With the band already connected in Gadgetbridge, open the matching **band4.bin** from your Android file manager and check the installer recognizes a watch face. You can also share the file with Notify for Mi Band. Some firmware versions may refuse custom faces. If installation is rejected, do not reset or unpair the band.
 
+## Amazfit photo backgrounds · Crique Azur
+
+Save the PNG to your phone and keep the watch connected. In Zepp, choose a style, select the image from your album and check the clock placement before syncing. The paths below come from the manuals. Physical transfers remain untested.
+
+- **Profile → Amazfit Band 7 → Watch Faces → Customized watch faces** · [PNG 194 × 368](https://norulab.com/assets/portfolio/rivage-crique-azur-194x368.png) · [Manual](https://support.amazfit.com/en/amazfit_band_7/files/user-manual.pdf.pdf#page=3)
+- **Device → Amazfit T-Rex Dual Solar → Watch Faces → Photo Watch Face** · [PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · [Manual](https://support.amazfit.com/en/amazfit_t-rex_dual_solar/files/user-manual.pdf.pdf#page=6)
+- **Devices → Amazfit Cheetah 2 Ultra → Watch Face Store → Custom background** · [PNG 480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) · [Manual](https://support.amazfit.com/en/amazfit_cheetah_2_ultra/files/user-manual%28NFC%29.pdf.pdf#page=5)
+- **Profile → My devices → Amazfit GTR 4 Limited Edition → Watch Faces → Custom Background** · [PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · [Manual](https://support.amazfit.com/it/amazfit_gtr_4_limited_edition/files/user-manual.pdf.pdf#page=4)
+- **Profile → Amazfit GTR 3 Pro Limited Edition → Watch Faces → Custom background** · [PNG 480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) · [Manual](https://support.amazfit.com/it/amazfit_gtr_3_pro_limited_edition/files/user-manual.pdf.pdf#page=4)
+
 ## Amazfit GTR 3 Pro
 
 [Choose a design at Norulab](https://norulab.com/en/watch-faces/#atelier-gtr3pro) · [Download five GTR 3 Pro ZIP files](https://github.com/Norulab/Band-and-Bip/releases/tag/gtr3pro-v0.1.0) · [File checks](gtr.json)
