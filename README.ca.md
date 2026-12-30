@@ -1,5 +1,9 @@
 # Esferes Xiaomi i Amazfit
 
+**Les mateixes esferes gratuïtes a Garmin**
+
+[Quai 08](https://norulab.com/ca/esferes/colleccio-garmin/quai-08/) · [En marge](https://norulab.com/ca/esferes/colleccio-garmin/en-marge/) · [Magnétique](https://norulab.com/ca/esferes/colleccio-garmin/magnetique/) · [Banquise](https://norulab.com/ca/esferes/colleccio-garmin/banquise/) · [Ligne de fuite](https://norulab.com/ca/esferes/colleccio-garmin/ligne-de-fuite/)
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md) · [Español](README.es.md) · [Català](README.ca.md)
 
 Versions preliminars gratuïtes de Norulab. Els fitxers s’han comprovat amb programari. Cal provar la transferència i la compatibilitat del microprogramari al rellotge. Atura’t si l’instal·lador no reconeix l’esfera.
