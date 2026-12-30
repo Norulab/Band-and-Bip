@@ -2,7 +2,7 @@
 
 # Atelier • Xiaomi and Amazfit
 
-[简体中文安装指南](README.zh-CN.md)
+[简体中文安装指南](README.zh-CN.md) · [Français](README.fr.md) · [Español](README.es.md) · [Català](README.ca.md)
 
 Five free watch faces by Norulab, in separate native formats. Each displays 24-hour time, day and month. In order from left to right: **Quai 08**, **En marge**, **Magnétique**, **Banquise**, **Ligne de fuite**. These are static illustrations with live time and date fields. No animation.
 
