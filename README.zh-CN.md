@@ -42,6 +42,24 @@ Norulab 设计的五款免费表盘。从左到右依次为 **Quai 08、En marge
 | [9 Pro](https://norulab.com/en/watch-faces/crique-azur/#mi-band-9-pro) | [336 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-336x480.png) |
 | [10 Pro](https://norulab.com/en/watch-faces/crique-azur/#mi-band-10-pro) | [336 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-336x480.png) |
 
+## REDMI Watch 和 Xiaomi Watch · 照片背景
+
+点击型号查看小米运动健康（Mi Fitness）的设置步骤。请按型号下载对应的 PNG 图片，Watch S5 请先确认表壳尺寸。
+
+| 型号 | 图片 |
+| --- | --- |
+| [REDMI Watch 6 / 6 NFC](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-6) | [432 × 514](https://norulab.com/assets/portfolio/rivage-crique-azur-432x514.png) |
+| [REDMI Watch 6 Active](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-6-active) | [402 × 476](https://norulab.com/assets/portfolio/rivage-crique-azur-402x476.png) |
+| [Redmi Watch 2 Lite](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-2-lite) | [320 × 360](https://norulab.com/assets/portfolio/rivage-crique-azur-320x360.png) |
+| [REDMI Watch 3](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-3) | [390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) |
+| [REDMI Watch 3 Active](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-3-active) | [402 × 476](https://norulab.com/assets/portfolio/rivage-crique-azur-402x476.png) |
+| [REDMI Watch 4](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-4) | [402 × 476](https://norulab.com/assets/portfolio/rivage-crique-azur-402x476.png) |
+| [REDMI Watch 5](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-5) | [432 × 514](https://norulab.com/assets/portfolio/rivage-crique-azur-432x514.png) |
+| [REDMI Watch 5 Lite / 5 Active](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-5-lite-active) | [402 × 476](https://norulab.com/assets/portfolio/rivage-crique-azur-402x476.png) |
+| [Xiaomi Watch S3 / S4](https://norulab.com/en/watch-faces/crique-azur/#xiaomi-watch-s3-s4) | [466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-cmf-album.png) |
+| [Xiaomi Watch S5 41mm](https://norulab.com/en/watch-faces/crique-azur/#xiaomi-watch-s5-41) | [466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) |
+| [Xiaomi Watch S5 46mm](https://norulab.com/en/watch-faces/crique-azur/#xiaomi-watch-s5-46) | [480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) |
+
 ## 小米手环 4
 
 [选择表盘](https://norulab.com/en/watch-faces/#atelier-band4) · [下载五款 .bin 文件](https://github.com/Norulab/Band-and-Bip/releases/tag/band4-v0.1.0) · [校验记录](band4.json)
