@@ -82,3 +82,18 @@ Elige el modelo para consultar las instrucciones. El reloj muestra la hora sobre
 | [Xiaomi Watch S3 / S4](https://norulab.com/es/esferas/crique-azur/#xiaomi-watch-s3-s4) | [466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-cmf-album.png) |
 | [Xiaomi Watch S5 41mm](https://norulab.com/es/esferas/crique-azur/#xiaomi-watch-s5-41) | [466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) |
 | [Xiaomi Watch S5 46mm](https://norulab.com/es/esferas/crique-azur/#xiaomi-watch-s5-46) | [480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) |
+
+## Fondos de foto Amazfit en Zepp
+
+Guarda el PNG en el teléfono. En Zepp, elige una esfera de foto, selecciona el fondo y comprueba la posición de la hora antes de sincronizar.
+
+| Modelo | PNG | Manual |
+| --- | --- | --- |
+| Band 7 | [PNG 194 × 368](https://norulab.com/assets/portfolio/rivage-crique-azur-194x368.png) | [Manual](https://support.amazfit.com/en/amazfit_band_7/files/user-manual.pdf.pdf#page=3) |
+| T-Rex Dual Solar | [PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) | [Manual](https://support.amazfit.com/en/amazfit_t-rex_dual_solar/files/user-manual.pdf.pdf#page=6) |
+| Cheetah 2 Ultra | [PNG 480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) | [Manual](https://support.amazfit.com/en/amazfit_cheetah_2_ultra/files/user-manual%28NFC%29.pdf.pdf#page=5) |
+| GTR 4 Limited Edition | [PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) | [Manual](https://support.amazfit.com/it/amazfit_gtr_4_limited_edition/files/user-manual.pdf.pdf#page=4) |
+| GTR 3 Pro Limited Edition | [PNG 480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) | [Manual](https://support.amazfit.com/it/amazfit_gtr_3_pro_limited_edition/files/user-manual.pdf.pdf#page=4) |
+| Active 2 (Round) | [PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) | [Manual](https://support.amazfit.com/en/amazfit_active_2%28round%29/files/user-manual%28NFC%29.pdf.pdf#page=4) |
+| Active 2 (Square) | [PNG 390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) | [Manual](https://support.amazfit.com/it/amazfit_active_2%28square%29/files/user-manual%28NFC%29.pdf.pdf#page=4) |
+| Cheetah (Square) | [PNG 390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) | [Manual](https://support.amazfit.com/en/amazfit_cheetah%28square%29/files/user-manual.pdf.pdf#page=5) |
