@@ -57,3 +57,28 @@ Només perfils 229, 230, 242 i 6095106. Data en format mes-dia. Obre el ZIP sens
 - [Ligne de fuite · ZIP](https://github.com/Norulab/Band-and-Bip/releases/download/gtr3pro-v0.1.0/norulab-ligne-de-fuite-gtr3pro.zip)
 
 [Deu esferes de pagament per a Garmin](https://norulab.com/ca/esferes/#atelier-garmin)
+
+## Fons de foto Crique Azur a Mi Fitness
+
+Tria el model per consultar les instruccions. El rellotge mostra l’hora sobre el fons PNG.
+
+| Model | PNG |
+| --- | --- |
+| [8](https://norulab.com/ca/esferes/crique-azur/#mi-band-8) | [194 × 368](https://norulab.com/assets/portfolio/rivage-crique-azur-194x368.png) |
+| [8 Pro](https://norulab.com/ca/esferes/crique-azur/#mi-band-8-pro) | [256 × 402](https://norulab.com/assets/portfolio/rivage-crique-azur-galaxy-fit3.png) |
+| [8 Active](https://norulab.com/ca/esferes/crique-azur/#mi-band-8-active) | [256 × 402](https://norulab.com/assets/portfolio/rivage-crique-azur-galaxy-fit3.png) |
+| [9](https://norulab.com/ca/esferes/crique-azur/#mi-band-9) | [192 × 490](https://norulab.com/assets/portfolio/rivage-crique-azur-192x490.png) |
+| [9 Active](https://norulab.com/ca/esferes/crique-azur/#mi-band-9-active) | [256 × 402](https://norulab.com/assets/portfolio/rivage-crique-azur-galaxy-fit3.png) |
+| [9 Pro](https://norulab.com/ca/esferes/crique-azur/#mi-band-9-pro) | [336 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-336x480.png) |
+| [10 Pro](https://norulab.com/ca/esferes/crique-azur/#mi-band-10-pro) | [336 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-336x480.png) |
+| [REDMI Watch 6 / 6 NFC](https://norulab.com/ca/esferes/crique-azur/#redmi-watch-6) | [432 × 514](https://norulab.com/assets/portfolio/rivage-crique-azur-432x514.png) |
+| [REDMI Watch 6 Active](https://norulab.com/ca/esferes/crique-azur/#redmi-watch-6-active) | [402 × 476](https://norulab.com/assets/portfolio/rivage-crique-azur-402x476.png) |
+| [Redmi Watch 2 Lite](https://norulab.com/ca/esferes/crique-azur/#redmi-watch-2-lite) | [320 × 360](https://norulab.com/assets/portfolio/rivage-crique-azur-320x360.png) |
+| [REDMI Watch 3](https://norulab.com/ca/esferes/crique-azur/#redmi-watch-3) | [390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) |
+| [REDMI Watch 3 Active](https://norulab.com/ca/esferes/crique-azur/#redmi-watch-3-active) | [402 × 476](https://norulab.com/assets/portfolio/rivage-crique-azur-402x476.png) |
+| [REDMI Watch 4](https://norulab.com/ca/esferes/crique-azur/#redmi-watch-4) | [402 × 476](https://norulab.com/assets/portfolio/rivage-crique-azur-402x476.png) |
+| [REDMI Watch 5](https://norulab.com/ca/esferes/crique-azur/#redmi-watch-5) | [432 × 514](https://norulab.com/assets/portfolio/rivage-crique-azur-432x514.png) |
+| [REDMI Watch 5 Lite / 5 Active](https://norulab.com/ca/esferes/crique-azur/#redmi-watch-5-lite-active) | [402 × 476](https://norulab.com/assets/portfolio/rivage-crique-azur-402x476.png) |
+| [Xiaomi Watch S3 / S4](https://norulab.com/ca/esferes/crique-azur/#xiaomi-watch-s3-s4) | [466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-cmf-album.png) |
+| [Xiaomi Watch S5 41mm](https://norulab.com/ca/esferes/crique-azur/#xiaomi-watch-s5-41) | [466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) |
+| [Xiaomi Watch S5 46mm](https://norulab.com/ca/esferes/crique-azur/#xiaomi-watch-s5-46) | [480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) |
