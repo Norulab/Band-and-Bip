@@ -1,5 +1,9 @@
 # Esferas Xiaomi y Amazfit
 
+**Las mismas esferas gratuitas en Garmin**
+
+[Quai 08](https://norulab.com/es/esferas/coleccion-garmin/quai-08/) · [En marge](https://norulab.com/es/esferas/coleccion-garmin/en-marge/) · [Magnétique](https://norulab.com/garmin-watch-faces/es/magnetique/) · [Banquise](https://norulab.com/garmin-watch-faces/es/banquise/) · [Ligne de fuite](https://norulab.com/garmin-watch-faces/es/ligne-de-fuite/)
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md) · [Español](README.es.md) · [Català](README.ca.md)
 
 Versiones preliminares gratuitas de Norulab. Los archivos se han comprobado por software. La transferencia y la compatibilidad con el firmware requieren pruebas en el reloj. Detente si el instalador no reconoce la esfera.
