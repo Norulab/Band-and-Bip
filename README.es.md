@@ -14,6 +14,8 @@ Versiones preliminares gratuitas de Norulab. Los archivos se han comprobado por 
 
 Solo Smart Band 10 estándar. Con la pulsera conectada, abre OpenMemeBand para Android (alfa) y selecciona Band → Faces & apps → Install face from file. Elige el archivo FACE.
 
+Para usar Notify for Xiaomi en Android, sincroniza tus datos antes de quitar Mi Fitness. La [tabla de compatibilidad](https://mibandnotify.com/xiaomi-mi-band/) indica que hay que desinstalar la aplicación oficial. Si la pulsera ya está conectada a Notify, comparte el archivo FACE desde el gestor de archivos. Las [instrucciones de Rivage](https://norulab.com/es/esferas/#rivage-band10-notify) ilustran este método.
+
 - [Quai 08 · FACE](https://github.com/Norulab/Band-and-Bip/releases/download/band10-v0.1.0/norulab-quai-08-band10.face)
 - [En marge · FACE](https://github.com/Norulab/Band-and-Bip/releases/download/band10-v0.1.0/norulab-en-marge-band10.face)
 - [Magnétique · FACE](https://github.com/Norulab/Band-and-Bip/releases/download/band10-v0.1.0/norulab-magnetique-band10.face)
