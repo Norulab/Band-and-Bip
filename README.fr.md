@@ -1,5 +1,9 @@
 # Cadrans Xiaomi et Amazfit
 
+**Les mêmes cadrans gratuits sur Garmin**
+
+[Quai 08](https://norulab.com/fr/cadrans/collection-garmin/quai-08/) · [En marge](https://norulab.com/fr/cadrans/collection-garmin/en-marge/) · [Magnétique](https://norulab.com/garmin-watch-faces/fr/magnetique/) · [Banquise](https://norulab.com/garmin-watch-faces/fr/banquise/) · [Ligne de fuite](https://norulab.com/garmin-watch-faces/fr/ligne-de-fuite/)
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md) · [Español](README.es.md) · [Català](README.ca.md)
 
 Préversions gratuites de Norulab. Les fichiers ont été vérifiés en logiciel. Le transfert et la compatibilité du micrologiciel restent à tester sur montre. Arrête si l’installateur ne reconnaît pas le cadran.
