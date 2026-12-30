@@ -28,6 +28,20 @@ Norulab 设计的五款免费表盘。从左到右依次为 **Quai 08、En marge
 
 小米官方说明：[小米手环 11](https://www.mi.com/global/support/faq/details/KA-731992/) · [小米手环 11 NFC](https://www.mi.com/global/support/faq/details/KA-731995/)
 
+## 小米手环 8、9 和 10 Pro · 照片背景
+
+请按具体型号下载 Crique Azur 图片，并查看小米运动健康（Mi Fitness）的设置步骤。图片仅作为背景，时间由手环显示。
+
+| 型号 | 图片 |
+| --- | --- |
+| [8](https://norulab.com/en/watch-faces/crique-azur/#mi-band-8) | [194 × 368](https://norulab.com/assets/portfolio/rivage-crique-azur-194x368.png) |
+| [8 Pro](https://norulab.com/en/watch-faces/crique-azur/#mi-band-8-pro) | [256 × 402](https://norulab.com/assets/portfolio/rivage-crique-azur-galaxy-fit3.png) |
+| [8 Active](https://norulab.com/en/watch-faces/crique-azur/#mi-band-8-active) | [256 × 402](https://norulab.com/assets/portfolio/rivage-crique-azur-galaxy-fit3.png) |
+| [9](https://norulab.com/en/watch-faces/crique-azur/#mi-band-9) | [192 × 490](https://norulab.com/assets/portfolio/rivage-crique-azur-192x490.png) |
+| [9 Active](https://norulab.com/en/watch-faces/crique-azur/#mi-band-9-active) | [256 × 402](https://norulab.com/assets/portfolio/rivage-crique-azur-galaxy-fit3.png) |
+| [9 Pro](https://norulab.com/en/watch-faces/crique-azur/#mi-band-9-pro) | [336 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-336x480.png) |
+| [10 Pro](https://norulab.com/en/watch-faces/crique-azur/#mi-band-10-pro) | [336 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-336x480.png) |
+
 ## 小米手环 4
 
 [选择表盘](https://norulab.com/en/watch-faces/#atelier-band4) · [下载五款 .bin 文件](https://github.com/Norulab/Band-and-Bip/releases/tag/band4-v0.1.0) · [校验记录](band4.json)

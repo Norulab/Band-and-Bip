@@ -24,6 +24,20 @@ Prefer a photo background? Use [Crique Azur in Mi Fitness](https://norulab.com/e
 
 **Smart Band 11** · [日本語で読む Mi Fitness の設定ガイド](https://github.com/Norulab/.github/blob/main/profile/smart-band-11.ja.md) · [Photo background for Smart Band 11](https://norulab.com/en/watch-faces/crique-azur/#mi-band-11). Use the PNG with Mi Fitness for this model.
 
+## Xiaomi Smart Band 8, 9 and 10 Pro · Photo backgrounds
+
+Choose your exact model for the Crique Azur PNG and Mi Fitness instructions. These are photo backgrounds. The band displays the time.
+
+| Model | PNG |
+| --- | --- |
+| [8](https://norulab.com/en/watch-faces/crique-azur/#mi-band-8) | [194 × 368](https://norulab.com/assets/portfolio/rivage-crique-azur-194x368.png) |
+| [8 Pro](https://norulab.com/en/watch-faces/crique-azur/#mi-band-8-pro) | [256 × 402](https://norulab.com/assets/portfolio/rivage-crique-azur-galaxy-fit3.png) |
+| [8 Active](https://norulab.com/en/watch-faces/crique-azur/#mi-band-8-active) | [256 × 402](https://norulab.com/assets/portfolio/rivage-crique-azur-galaxy-fit3.png) |
+| [9](https://norulab.com/en/watch-faces/crique-azur/#mi-band-9) | [192 × 490](https://norulab.com/assets/portfolio/rivage-crique-azur-192x490.png) |
+| [9 Active](https://norulab.com/en/watch-faces/crique-azur/#mi-band-9-active) | [256 × 402](https://norulab.com/assets/portfolio/rivage-crique-azur-galaxy-fit3.png) |
+| [9 Pro](https://norulab.com/en/watch-faces/crique-azur/#mi-band-9-pro) | [336 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-336x480.png) |
+| [10 Pro](https://norulab.com/en/watch-faces/crique-azur/#mi-band-10-pro) | [336 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-336x480.png) |
+
 ## Amazfit Active 2 Square
 
 [Download Crique Azur (390 × 450 PNG)](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) · [Amazfit instructions](https://support.amazfit.com/us/amazfit_active_2%28square%29/docs/O8WGddIj8oyuznxEyQVcFxjsngb)
