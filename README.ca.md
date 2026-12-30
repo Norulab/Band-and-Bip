@@ -14,6 +14,8 @@ Versions preliminars gratuïtes de Norulab. Els fitxers s’han comprovat amb pr
 
 Només Smart Band 10 estàndard. Amb la polsera connectada, obre OpenMemeBand per a Android (alfa) i tria Band → Faces & apps → Install face from file. Selecciona el fitxer FACE.
 
+Per fer servir Notify for Xiaomi a Android, sincronitza les dades abans de treure Mi Fitness. La [taula de compatibilitat](https://mibandnotify.com/xiaomi-mi-band/) indica que cal desinstal·lar l’aplicació oficial. Si la polsera ja està connectada a Notify, comparteix el fitxer FACE des del gestor de fitxers. Les [instruccions de Rivage](https://norulab.com/ca/esferes/#rivage-band10-notify) il·lustren aquest mètode.
+
 - [Quai 08 · FACE](https://github.com/Norulab/Band-and-Bip/releases/download/band10-v0.1.0/norulab-quai-08-band10.face)
 - [En marge · FACE](https://github.com/Norulab/Band-and-Bip/releases/download/band10-v0.1.0/norulab-en-marge-band10.face)
 - [Magnétique · FACE](https://github.com/Norulab/Band-and-Bip/releases/download/band10-v0.1.0/norulab-magnetique-band10.face)
