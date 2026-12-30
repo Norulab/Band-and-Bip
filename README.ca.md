@@ -52,6 +52,8 @@ Només Bip i Bip Lite originals. A Amazfish, selecciona Install File i comprova 
 
 Només perfils 229, 230, 242 i 6095106. Data en format mes-dia. Obre el ZIP sense descomprimir-lo a Gadgetbridge per a Android i comprova la previsualització i el nom Norulab.
 
+Comprova el model abans de transferir el fitxer. Gadgetbridge també pot reconèixer el ZIP als GTR 3 i GTR 4. Fes servir aquest fitxer només en un GTR 3 Pro.
+
 - [Quai 08 · ZIP](https://github.com/Norulab/Band-and-Bip/releases/download/gtr3pro-v0.1.0/norulab-quai-08-gtr3pro.zip)
 - [En marge · ZIP](https://github.com/Norulab/Band-and-Bip/releases/download/gtr3pro-v0.1.0/norulab-en-marge-gtr3pro.zip)
 - [Magnétique · ZIP](https://github.com/Norulab/Band-and-Bip/releases/download/gtr3pro-v0.1.0/norulab-magnetique-gtr3pro.zip)

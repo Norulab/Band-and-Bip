@@ -115,6 +115,8 @@ Norulab 设计的五款免费表盘。从左到右依次为 **Quai 08、En marge
 
 仅适用于 480 × 480 的 GTR 3 Pro，设备配置编号为 229、230、242 或 6095106。日期格式为月-日。请勿解压 ZIP。确认手表已连接到 Android 版 Gadgetbridge 后，打开 ZIP 并核对表盘及作者。若安装器未识别为表盘或手表拒绝安装，请停止操作。
 
+传输前请确认手表型号。Gadgetbridge 也可能在 GTR 3 或 GTR 4 上识别此 ZIP 文件。请仅在 GTR 3 Pro 上使用。
+
 这些独立开发版本的 ZPM 文件记录了生产模式及 `expiredTime` 值 172800。实际有效期及设备兼容性仍待确认。
 
 也可以按照 [Zepp 照片表盘指南](https://norulab.com/en/watch-faces/crique-azur/#zepp) 为 GTR 3 Pro 选择手机中的照片。此方法无需开发版 ZIP 文件。

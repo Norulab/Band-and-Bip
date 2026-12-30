@@ -111,6 +111,8 @@ Save the PNG to your phone and keep the watch connected. In Zepp, choose a style
 
 For 480 × 480 GTR 3 Pro profiles 229, 230, 242 and 6095106 only. The calendar uses **MM-DD** here. Do not extract the ZIP. With the watch already connected in Gadgetbridge on Android, open the ZIP and check the design and author. Stop if your watch rejects the package or the installer does not identify a watch face.
 
+Check the watch model before transfer. Gadgetbridge can also recognise the ZIP on a GTR 3 or GTR 4. Use this file only on a GTR 3 Pro.
+
 These are independent development builds, not store registrations. ZPM records production mode and an expiredTime value of 172800. Installation lifetime and device acceptance have not been established. Rebuild locally from source if needed.
 
 For a personal photo on the GTR 3 Pro, follow the [Zepp photo guide](https://norulab.com/en/watch-faces/crique-azur/#zepp). This option uses a picture from your phone rather than a development ZIP.
