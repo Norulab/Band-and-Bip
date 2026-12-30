@@ -97,3 +97,7 @@ Enregistrez le PNG sur le téléphone. Dans Zepp, choisissez un cadran photo, s�
 | Active 2 (Round) | [PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) | [Notice](https://support.amazfit.com/en/amazfit_active_2%28round%29/files/user-manual%28NFC%29.pdf.pdf#page=4) |
 | Active 2 (Square) | [PNG 390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) | [Notice](https://support.amazfit.com/it/amazfit_active_2%28square%29/files/user-manual%28NFC%29.pdf.pdf#page=4) |
 | Cheetah (Square) | [PNG 390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) | [Notice](https://support.amazfit.com/en/amazfit_cheetah%28square%29/files/user-manual.pdf.pdf#page=5) |
+| T-Rex 3 | [PNG 480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) | [Notice](https://support.amazfit.com/en/amazfit_t-rex_3/docs/B8Ord3VpLoUshFxZdMFccsh2nyc) |
+| T-Rex 3 Pro 48 mm | [PNG 480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) | [Notice](https://support.amazfit.com/us/amazfit_t-rex_3_pro/docs/NIi5dcm0Zo3eXmxFXBjc7IXhnTg) |
+| T-Rex 3 Pro 44 mm | [PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) | [Notice](https://support.amazfit.com/us/amazfit_t-rex_3_pro_44mm/docs/Dw0RdtQm6oXhBDxRTjCc5q2PnJc) |
+| Balance | [PNG 480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) | [Notice](https://support.amazfit.com/it/amazfit_balance/files/user-manual.pdf.pdf#page=5) |

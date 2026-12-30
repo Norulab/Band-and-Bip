@@ -100,6 +100,10 @@ Norulab 设计的五款免费表盘。从左到右依次为 **Quai 08、En marge
 - **设备 → Amazfit Active 2 (Round) → 表盘 → 自定义背景** · [PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · [说明书](https://support.amazfit.com/en/amazfit_active_2%28round%29/files/user-manual%28NFC%29.pdf.pdf#page=4)
 - **设备 → Amazfit Active 2 (Square) → 表盘 → 照片表盘** · [PNG 390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) · [说明书](https://support.amazfit.com/it/amazfit_active_2%28square%29/files/user-manual%28NFC%29.pdf.pdf#page=4)
 - **我的 → Amazfit Cheetah (Square) → 表盘 → 自定义背景** · [PNG 390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) · [说明书](https://support.amazfit.com/en/amazfit_cheetah%28square%29/files/user-manual.pdf.pdf#page=5)
+- **我的 → Amazfit T-Rex 3 → 表盘 → 自定义背景** · [PNG 480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) · [说明书](https://support.amazfit.com/en/amazfit_t-rex_3/docs/B8Ord3VpLoUshFxZdMFccsh2nyc)
+- **我的 → Amazfit T-Rex 3 Pro 48 mm → 表盘 → 自定义背景** · [PNG 480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) · [说明书](https://support.amazfit.com/us/amazfit_t-rex_3_pro/docs/NIi5dcm0Zo3eXmxFXBjc7IXhnTg)
+- **我的 → Amazfit T-Rex 3 Pro 44 mm → 表盘 → 自定义背景** · [PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · [说明书](https://support.amazfit.com/us/amazfit_t-rex_3_pro_44mm/docs/Dw0RdtQm6oXhBDxRTjCc5q2PnJc)
+- **我的 → 我的设备 → Amazfit Balance → 表盘 → 自定义背景** · [PNG 480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) · [说明书](https://support.amazfit.com/it/amazfit_balance/files/user-manual.pdf.pdf#page=5)
 
 **裁剪前请确认具体版本。** Bip 5 Core（8782089）与 Unity 均为 320 × 380，但目前只有 Unity 的说明书明确列出了照片菜单。Zeus 中 GTR 4 New（9437441）为 480 × 480，普通 GTR 4 为 466 × 466。GTS 4 mini new（9502977）为 390 × 450，原版为 336 × 384。请先确认能否选择照片。仅凭 A2040 或 A2035 无法区分版本。 [Zepp](https://github.com/orgs/zepp-health/discussions/646)
 
