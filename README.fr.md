@@ -84,6 +84,7 @@ Choisissez votre modèle pour voir la notice. La montre affiche l’heure sur le
 | [REDMI Watch 5](https://norulab.com/fr/cadrans/crique-azur/#redmi-watch-5) | [432 × 514](https://norulab.com/assets/portfolio/rivage-crique-azur-432x514.png) |
 | [REDMI Watch 5 Lite / 5 Active](https://norulab.com/fr/cadrans/crique-azur/#redmi-watch-5-lite-active) | [402 × 476](https://norulab.com/assets/portfolio/rivage-crique-azur-402x476.png) |
 | [Xiaomi Watch S3 / S4](https://norulab.com/fr/cadrans/crique-azur/#xiaomi-watch-s3-s4) | [466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-cmf-album.png) |
+| [Xiaomi Watch S4 41 mm](https://www.mi.com/pk/support/faq/details/KA-608032/) | [466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-cmf-album.png) |
 | [Xiaomi Watch S5 41mm](https://norulab.com/fr/cadrans/crique-azur/#xiaomi-watch-s5-41) | [466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) |
 | [Xiaomi Watch S5 46mm](https://norulab.com/fr/cadrans/crique-azur/#xiaomi-watch-s5-46) | [480 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-480x480.png) |
 
