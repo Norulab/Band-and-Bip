@@ -77,6 +77,7 @@ Choisissez votre modèle pour voir la notice. La montre affiche l’heure sur le
 | [10 Pro](https://norulab.com/fr/cadrans/crique-azur/#mi-band-10-pro) | [336 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-336x480.png) |
 | [REDMI Watch 6 / 6 NFC](https://norulab.com/fr/cadrans/crique-azur/#redmi-watch-6) | [432 × 514](https://norulab.com/assets/portfolio/rivage-crique-azur-432x514.png) |
 | [REDMI Watch 6 Active](https://norulab.com/fr/cadrans/crique-azur/#redmi-watch-6-active) | [402 × 476](https://norulab.com/assets/portfolio/rivage-crique-azur-402x476.png) |
+| [REDMI Watch 6 Lite](https://www.mi.com/global/support/faq/details/KA-728114/) | [410 × 502](https://raw.githubusercontent.com/Norulab/.github/461496a73a5ba0a5d0cffa9b8d8e01c8bdc71558/profile/rivage-crique-azur-410x502.png) |
 | [Redmi Watch 2 Lite](https://norulab.com/fr/cadrans/crique-azur/#redmi-watch-2-lite) | [320 × 360](https://norulab.com/assets/portfolio/rivage-crique-azur-320x360.png) |
 | [REDMI Watch 3](https://norulab.com/fr/cadrans/crique-azur/#redmi-watch-3) | [390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png) |
 | [REDMI Watch 3 Active](https://norulab.com/fr/cadrans/crique-azur/#redmi-watch-3-active) | [402 × 476](https://norulab.com/assets/portfolio/rivage-crique-azur-402x476.png) |
